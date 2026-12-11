@@ -1,8 +1,5 @@
 # Optimization Trajectories and Spectral Evolution of Hidden Representations
 
-**Course:** CAI3002 — Mathematical Foundations for AI (Option III, Track 4)  
-**Institution:** AAST – CCIT | **Lecturer:** Muhamed Abdulhadi Obied, Ph.D.
-
 A pure-NumPy investigation linking **loss landscape geometry** (exact Hessian spectral bounds and non-convex saddle escape) with the **spectral evolution of hidden representations** inside a 3-layer Multi-Layer Perceptron (`784 → 64 → 32 → 10`) trained on stratified MNIST.
 
 ---
